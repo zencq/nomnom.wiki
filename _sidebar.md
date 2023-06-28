@@ -1,48 +1,48 @@
 ### About NomNom
 
-* [Home](Home)
-* [Features](Features) (outdated)
-* [Roadmap](Roadmap)
-* [Services](Services)
+* [[Home]]
+* [[Features]] (outdated)
+* [[Roadmap]]
+* [[Services]]
 
 ### Getting Started
 
-* [Compatibility](Compatibility.md)
-* [Installation](Installation.md)
-* [NomNom step-by-step for PlayStation](PlayStation.md)
-* [Manager](Manager.md)
-* [Menu](Menu.md)
-* [Settings](Settings.md)
+* [[Compatibility]]
+* [[Installation]]
+* [NomNom step-by-step for PlayStation](PlayStation)
+* [[Manager]]
+* [[Menu]]
+* [[Settings]]
 
 ### Account
 
-* [Overview](Account.md)
-* [Quicksilver Synthesis Companion](AccountQuicksilverSynthesisCompanion.md)
-* [Appearance Modifier](AccountAppearanceModifier.md)
-* [Catalogue](AccountCatalogue.md)
-* [Guide](AccountGuide.md)
+* [Overview](Account--Overview)
+* [Quicksilver Synthesis Companion](Account--Quicksilver-Synthesis-Companion)
+* [Appearance Modifier](Account--Appearance-Modifier)
+* [Catalogue](Account--Catalogue)
+* [Guide](Account--Guide)
 
 ### Save
 
-* [Overview](Save.md)
-* Assistant for No Man's Sky (work in progress)
-* [General](SaveGeneral.md)
-* [Exosuit](SaveSuit.md)
-* [Starship](SaveStarship.md)
-* [Multi-Tool](SaveWeapon.md)
-* [Freighter](SaveFreighter.md)
-* [Base](SaveBaseBuilding.md)
-* [Manage Fleet](SaveFrigate.md)
-* [Animal Companion](SaveCompanion.md)
-* [Planetary Settlement](SaveSettlement.md)
-* [Milestone](SaveMilestone.md)
-* [Discovery](SaveDiscovery.md)
-* [Exocraft](SaveVehicle.md)
-* [Quicksilver Synthesis Companion](SaveQuicksilverSynthesisCompanion.md)
-* [Catalogue](SaveCatalogue.md)
-* Inventory (work in progress)
-* [Collection](Collection.md)
+* [Overview](Save)
+* Assistant for No Man's Sky (wip)
+* [General](SaveGeneral)
+* [Exosuit](SaveSuit)
+* [Starship](SaveStarship)
+* [Multi-Tool](SaveWeapon)
+* [Freighter](SaveFreighter)
+* [Base](SaveBaseBuilding)
+* [Manage Fleet](SaveFrigate)
+* [Animal Companion](SaveCompanion)
+* [Planetary Settlement](SaveSettlement)
+* [Milestone](SaveMilestone)
+* [Discovery](SaveDiscovery)
+* [Exocraft](SaveVehicle)
+* [Quicksilver Synthesis Companion](SaveQuicksilverSynthesisCompanion)
+* [Catalogue](SaveCatalogue)
+* Inventory (wip)
+* [Collection](Collection)
 
 ### Advanced
-* [JSON editor](JSONEditor.md)
-* Modding (work in progress)
+* [JSON editor](JSONEditor)
+* Modding (wip)

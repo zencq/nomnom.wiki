@@ -5,22 +5,22 @@ Thank you for using NomNom!
 <img alt="Icon" src="https://raw.githubusercontent.com/wiki/zencq/NomNom/images/icon-transparent.png" width="43%"/>
 
 NomNom is the most complete savegame editor for [**No Man's Sky**](https://www.nomanssky.com/),
-and also shows contextual information around the data you are about to change.
-When completed you can also easily look up each item individually
-to examine its attributes, independently of a save, or get other useful information
-that are not related to a specific save (but enhanced if one is loaded).
+and also shows contextual information around the data you are about to change. When
+completed you can also easily look up each item individually to examine its attributes,
+independently of a save, or get other useful information that are not related to
+a specific save (but enhanced if one is loaded).
 
 The section on the right will help you navigate and give you all the information
-you need to get the most of all its features and answer all the questions you may
-have.
+you need to make the most of all the features and find answers to all the questions
+you may have.
 
 ## Feedback
 
 If you have not found what you were looking for or something is still unclear and
 could be improved you can use GitHub [Issues](https://github.com/zencq/NomNom/issues)
 or [Discussions](https://github.com/zencq/NomNom/discussions) or better join on
-[Discord](https://discord.gg/nomnom-762409407488720918) to quickly solve your problem and find
-a way to improve this wiki.
+[Discord](https://discord.gg/nomnom-762409407488720918) to quickly solve your problem
+and find a way to improve this wiki.
 
 ## Color Theory
 
