@@ -1,5 +1,3 @@
-# Collections
-
 Manage your collection. Collections are a bunch of files that contains data about
 something (e.g. a Starship). As you can only have a limited number of those things,
 the collection features allows you to back them or download something you like and
@@ -12,7 +10,7 @@ possibility to keep things you like and get them back with a single click.
 
 To open the collection window click on the button with the arrow to the top right.
 The other buttons let you choose a preview image, <span style="color: red;">open
-[JSON editor](JSONEditor.md) at the location the things is stored</span>, and open
+[[JSON Editor]] at the location the things is stored</span>, and open
 the respective channel in [Hub]() on Discord.
 
 In the textbox below the images you can enter a name or description (depending on

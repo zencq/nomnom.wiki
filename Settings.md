@@ -1,5 +1,3 @@
-# Settings
-
 All persistent settings are changeable here. Additionally to these, the main window
 size and position will be stored.
 
@@ -77,22 +75,22 @@ These modes are available:
 * **Modding**: Removes all restrictions except it would break your save and allows the
   usage of modding database to extend or overwrite existing values.
 
-Have a look at the [Modding](Modding.md) section to learn more about the possibilities
-and how to use it.
+<!-- Have a look at the [Modding](Modding.md) section to learn more about the possibilities
+and how to use it. -->
 
 Restrictions are in place in these areas:
-* [Exosuit Health](SaveSuit.md#health)
-* [Starship Customization](SaveShip.md#customization)
-* [Starship Base Stats](SaveShip.md#base-stats)
-* [Multi-Tool Base Stats](SaveWeapon.md#base-stats)
-* [Freighter Base Stats](SaveFreighter.md#base-stats)
+* [Exosuit Health](Save.-Exosuit#health)
+* [Starship Customization](Save.-Starship#customization)
+* [Starship Base Stats](Save.-Starship#base-stats)
+* [Multi-Tool Base Stats](Save.-Multi‐Tool#base-stats)
+* [Freighter Base Stats](Save.-Freighter#base-stats)
 
 ### Advanced
 
 Features that can easily break your save if you do not know what you are doing are
 locked behind this mode.
 
-It enables the [JSON editor](JSONeditor.md) in all places and allows you to set
+It enables the [[JSON Editor]] in all places and allows you to set
 resource strings directly in the UI where used.
 
 ### Debug
@@ -100,7 +98,7 @@ resource strings directly in the UI where used.
 If enabled it shows some additional data like ids where it is useful for the developer.
 
 Debug data are visible in these areas:
-* [Manager](Manager.md#Save)
+* [Manager](Manager#Save)
 
 ### Autosave
 
@@ -121,13 +119,14 @@ is 3.
 ### Donation E-Mail
 
 This field is for active supporters. Enter the email you registered with for the
-[service of your choice](Menu.md#donate) or what you gave me.
+[service of your choice](Menu#donate) or what you gave me.
 
 It will unlock exclusive features and give early-access to time-exclusive ones:
 
 | Type          | Feature                                                                   | Free for all  |
 |:--------------|:--------------------------------------------------------------------------|:--------------|
-| early-access  | Inventory transfer to the [Assistent for No Man's Sky](assistant.md) app  | 2022-12-25    |
+<!-- | early-access  | Inventory transfer to the [Assistent for No Man's Sky](assistant.md) app  | 2022-12-25    | -->
+| early-access  | Inventory transfer to the [Assistent for No Man's Sky]() app  | 2022-12-25    |
 
 <!-- early-access -->
 <!-- permanent ∞ -->

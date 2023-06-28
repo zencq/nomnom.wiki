@@ -1,5 +1,3 @@
-# Menu
-
 The menu on top of the windows gives you access to everything not directly related
 to save editing itself as well as some shortcuts.
 
@@ -11,7 +9,7 @@ Open a directory that contains save data. You wont see any files while browsing
 through your drive.
 
 You will also be asked whether you want to add it to your default directories if
-not already in it. See [Settings](Settings.md#Path) for more information about default
+not already in it. See [Settings](Settings#Locations) for more information about default
 directories.
 
 ### Open in Explorer
@@ -35,7 +33,7 @@ see those changes in the game.
 
 ### Settings
 
-Open the settings. See [Settings](Settings.md#Path) for more information.
+Open the settings. See [[Settings]] for more information.
 
 ## Edit
 
@@ -47,8 +45,8 @@ Export the current save to human-readable JSON
 
 Import an other save file into the currently selected one. This will completely
 overwrite the selected save. This wont adjust ownerships (bases for example) though.
-If you want to learn more about ownerships, have a look at the [Save Transfer](SaveTransfer.md#Ownership)
-section where is is explained in detail.
+<!--If you want to learn more about ownerships, have a look at the [Save Transfer](SaveTransfer.md#Ownership)
+section where is is explained in detail.-->
 
 You can import any single save file of any platform or human-readable JSON.
 
@@ -57,7 +55,7 @@ You can import any single save file of any platform or human-readable JSON.
 Open the Save Transfer wizard. With this you can transfer your saves from one platform
 or a account (of the same) to another.
 
-See [Save Transfer](SaveTransfer.md) for more information.
+<!-- See [Save Transfer](SaveTransfer.md) for more information. -->
 
 ### Donate
 
@@ -75,9 +73,9 @@ The menu opens a list of options I set up and open my page on the respective ser
 In return generous donators and active supports will get access to exclusive features
 as well as early-access to time-exclusive ones.
 
-The [Settings](Settings.md#donate) page has a full list of these benefits.
+The [Settings](Settings#donation-e-mail) page has a full list of these benefits.
 
 ## Help
 
-Here you can join [NomNom on Discord](https://discord.gg/nomnom-762409407488720918),
-check for updates and view [past](Changelog.md) and [upcoming](Roadmap.md) updates.
+You can join [NomNom on Discord](https://discord.gg/nomnom-762409407488720918),
+check for updates and view [past]([Changelog](https://github.com/zencq/NomNom/blob/master/CHANGELOG.md)) and [upcoming](Roadmap) updates.

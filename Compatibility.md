@@ -1,5 +1,3 @@
-# Compatibility
-
 ## Operating Systems
 
 NomNom currently runs only on Windows officially. All systems that .NET 6 is available
@@ -18,7 +16,7 @@ started when Beyond/Synthesis were around the lowest officially support version
 is **Beyond 2.11** but all older version can still be edited via the built-in JSON
 editor.
 
-See the [JSON editor](JSONEditor.md) section for more information how to use it.
+See the [[JSON Editor]] section for more information how to use it.
 
 Keep in mind that any new update can potentially break something small or big as
 seen with **Waypoint 4.00**. Depending on the size it can take a while until NomNom
@@ -41,7 +39,7 @@ Almost every platform No Man's Sky is available on is directly supported by NomN
 as you can see in the list below.
 
 All platforms on PC have a default location that is checked automatically at start
-and added to a list you can choose from (check [Manager](Manager.md) to see how
+and added to a list you can choose from (check [[Manager]] to see how
 it looks) if it has save data.
 
 Even if not in a default location the file(s) in it needs to have a specific name

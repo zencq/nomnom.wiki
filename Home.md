@@ -2,7 +2,7 @@
 
 Thank you for using NomNom!
 
-<img alt="Icon" src="https://raw.githubusercontent.com/wiki/zencq/NomNom/images/icon-transparent.png" width="43%"/>
+![NomNom Icon](images/icon.png)
 
 NomNom is the most complete savegame editor for [**No Man's Sky**](https://www.nomanssky.com/),
 and also shows contextual information around the data you are about to change. When
@@ -47,7 +47,7 @@ If you see something <span style="color: red;">red</span> on any of these pages,
 it means that this feature is <span style="color: red;">only available if the *Advanced
 Mode* is enabled</span>.
 
-To learn more about the different modes, have a look at the [Settings](Settings)
+To learn more about the different modes, have a look at the [[Settings]]
 page.
 
 ## Donation

@@ -1,9 +1,7 @@
-# Manager
-
 The manager is the main hub for all your editing. Here you can select the platform,
 slot, and actual save you want to edit.
 
-<img alt="Manager Overview" src="images/manager_overview.png"/>
+![Manager Overview](images/manager_overview.png)
 
 ## Sidebar
 
@@ -11,9 +9,9 @@ The sidebar on the left allows you to navigate to the different areas of editing
 You easily reach UI and JSON editing for your account data as well as the currently
 selected save.
 
-The use the JSON editor you have to enable the *Advance Mode* in the [Settings](Settings.md#Mode).
+The use the JSON editor you have to enable the *Advance Mode* in the [Settings](Settings#Mode).
 
-See the [Account](Account.md) and [Save](Save.md) sections for more details.
+See the [Account](Account.-Overview) and [Save](Save.-Overview) sections for more details.
 
 ## Statusbar
 

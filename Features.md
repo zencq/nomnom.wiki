@@ -1,5 +1,3 @@
-# Features
-
 This content of file gives you and full overview to all the features available in
 NomNom. For more details about something have a look at the respective pages.
 

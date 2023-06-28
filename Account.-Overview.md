@@ -20,12 +20,12 @@ If you want to claim these things for a specific save, you have to do that in th
 [save editing area](Save).
 
 You can edit the account data via UI in the categories below as well as via the
-built-in [JSON editor](JSONEditor).
+built-in [[JSON Editor]].
 
-* [Quicksilver Synthesis Companion](AccountQuicksilverSynthesisCompanion)
-* [Appearance Modifier](AccountAppearanceModifier)
-* [Catalogue](AccountCatalogue)
-* [Guide](AccountGuide)
+* [Quicksilver Synthesis Companion](Account.-Quicksilver-Synthesis-Companion)
+* [Appearance Modifier](Account.-Appearance-Modifier)
+* [Catalogue](Account.-Catalogue)
+* [Guide](Account.-Guide)
 
 There are some controls below each list in this area. You can search (while typing),
 clear the the search field, and lock and unlock all visible or all selected items.

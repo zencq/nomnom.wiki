@@ -1,5 +1,3 @@
-# Installation
-
 ## Download
 
 First you have to download the file **NomNom.zip** from either [GitHub](https://github.com/zencq/NomNom/releases)
@@ -20,14 +18,14 @@ to be used in NomNom if supported, otherwise english.
 Then the first thing you will see is a welcome window where you can directly select
 one of the automatically detected default locations or choose a custom location.
 
-<img alt="Welcome Window" src="images/welcome.png" width="75%"/>
+![Welcome Window](images/welcome.png)
 
 If you choose a custom location you will be asked whether you want to add it as
 an additional default location.
 
-All this can be changed anytime in the [Settings](Settings.md).
+All this can be changed anytime in the [[Settings]].
 
-After selection a location you can already see the [Manager](Manager.md) behind
+After selection a location you can already see the [[Manager]] behind
 the window showing you the saves, ready to use.
 
 In the background a few directories will be created to make it easier for you to

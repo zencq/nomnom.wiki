@@ -12,7 +12,7 @@ GitHub is the home of NomNom. Here you will find this wiki, the source code (in
 the future), you can create new issues and discussion, and it is used to host the
 compiled program.
 
-For that reason NomNom will access [github.com](https://github.com/) whenever something
+For that reason NomNom will access [GitHub.com](https://github.com/) whenever something
 mentioned below is needed:
 
 * Showing the [changelog](https://github.com/zencq/NomNom.wiki/blob/master/Changelog.md).

@@ -1,5 +1,3 @@
-# ROADMAP
-
 This order could be changed due to new game updates.
 Some points need validation to confirm that it's possible thing to do, so some
 of them might disappear unimplemented.
