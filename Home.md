@@ -2,7 +2,7 @@
 
 Thank you for using NomNom!
 
-<img alt="Icon" src="images\icon-transparent.png" width="43%"/>
+<img alt="Icon" src="https://raw.githubusercontent.com/wiki/zencq/NomNom/images/icon-transparent.png" width="43%"/>
 
 NomNom is the most complete savegame editor for [**No Man's Sky**](https://www.nomanssky.com/),
 and also shows contextual information around the data you are about to change.
@@ -23,6 +23,8 @@ or [Discussions](https://github.com/zencq/NomNom/discussions) or better join on
 a way to improve this wiki.
 
 ## Color Theory
+
+### GitHub Wikis currently do not support colors and those sections will be updated to use something else in the future.
 
 If you see something <span style="color: green;">green</span> on any of these pages,
 it means that this <span style="color: green;">behaves differently depending on
@@ -45,7 +47,7 @@ If you see something <span style="color: red;">red</span> on any of these pages,
 it means that this feature is <span style="color: red;">only available if the *Advanced
 Mode* is enabled</span>.
 
-To learn more about the different modes, have a look at the [Settings](Settings.md#mode)
+To learn more about the different modes, have a look at the [Settings](Settings)
 page.
 
 ## Donation
@@ -64,4 +66,4 @@ These services are set up:
 In return generous donators and active supports will get access to exclusive features
 as well as early-access to time-exclusive ones.
 
-The [Settings](Settings.md#donate) page has a full list of these benefits.
+The [Settings](Settings#donation-e-mail) page has a full list of these benefits.

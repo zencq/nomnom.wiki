@@ -1,9 +1,9 @@
 ### About NomNom
 
-* [Home](Home.md)
-* [Features](Features.md) (outdated)
-* [Roadmap](Roadmap.md)
-* [Services](Services.md)
+* [Home](Home)
+* [Features](Features) (outdated)
+* [Roadmap](Roadmap)
+* [Services](Services)
 
 ### Getting Started
 
