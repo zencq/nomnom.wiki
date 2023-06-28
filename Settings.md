@@ -125,8 +125,9 @@ It will unlock exclusive features and give early-access to time-exclusive ones:
 
 | Type          | Feature                                                                   | Free for all  |
 |:--------------|:--------------------------------------------------------------------------|:--------------|
+| early-access  | Inventory transfer to the [Assistent for No Man's Sky]() app              | 2022-12-25    |
+
 <!-- | early-access  | Inventory transfer to the [Assistent for No Man's Sky](assistant.md) app  | 2022-12-25    | -->
-| early-access  | Inventory transfer to the [Assistent for No Man's Sky]() app  | 2022-12-25    |
 
 <!-- early-access -->
 <!-- permanent ∞ -->
